@@ -8,4 +8,8 @@ COACHTECH でフルスタックWeb開発を学習中です。
 - **フロントエンド**: HTML5 / CSS / Blade
 - **データベース**: MySQL
 - **その他**: Docker / Git・GitHub
+## 📂 学習成果物
 
+COACHTECH 教材のハンズオンで作成したリポジトリです。
+[Blade App Practice](https://github.com/shun-19980928/blade-app-practice) — Bladeを使った商品一覧機能
+- [Database App Practice](https://github.com/shun-19980928/database-app-practice) — データベースの学習成果
