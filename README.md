@@ -13,3 +13,7 @@ COACHTECH でフルスタックWeb開発を学習中です。
 COACHTECH 教材のハンズオンで作成したリポジトリです。
 [Blade App Practice](https://github.com/shun-19980928/blade-app-practice) — Bladeを使った商品一覧機能
 - [Database App Practice](https://github.com/shun-19980928/database-app-practice) — データベースの学習成果
+- [Relation App Practice](https://github.com/shun-19980928/relation-app-practice) — Eloquentリレーションの実装
+- [Authorization App Practice](https://github.com/shun-19980928/authorization-app-practice) — 認可・ポリシーの実装
+- [Validation App Practice](https://github.com/shun-19980928/validation-app-practice) — バリデーション機能の実装
+- 
