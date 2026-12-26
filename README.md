@@ -42,3 +42,10 @@ COACHTECHの教材やハンズオンで作成したリポジトリです。
 - [GitHub Collab Practice](https://github.com/shun-19980928/github-collab-practice) — GitHubでの共同開発
 - [My First Git](https://github.com/shun-19980928/my-first-git) — Git・GitHubの基礎学習
 
+## 🌱 これから挑戦したいこと
+卒業したら人の記憶に残るものを作りたいです！
+
+## 📫 連絡先・リンク
+trevally.134@gmail.com
+
+釣りと野球がすきです！！
